@@ -2,8 +2,8 @@
 
 Download host for the deSPIRIA English fan translation patcher.
 
-**There is nothing to download yet.** When the first build is ready it will appear
-under [Releases](../../releases) as a single Windows `.exe`.
+**There is nothing to download yet.** Builds appear under
+[Releases](../../releases) as a single Windows `.exe`.
 
 ## What it is
 
@@ -14,7 +14,7 @@ original disc, and the patcher produces a patched, playable image.
 No game data is distributed here. The patcher is useless without a disc you
 already own.
 
-## How to use it (once a release exists)
+## How to use it
 
 1. Download the `.exe` from the Releases page.
 2. Run it and point it at your own GD-ROM dump.
@@ -24,3 +24,7 @@ already own.
 
 This repository holds release binaries and nothing else. Source, tooling, and
 translation work live elsewhere and are not public.
+
+That is not permanent. The full contents will be made public once the
+translation is complete, or if the team were to disband before then (very
+unlikely).
