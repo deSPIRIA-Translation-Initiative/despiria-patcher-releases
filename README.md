@@ -2,8 +2,8 @@
 
 Download host for the deSPIRIA English fan translation patcher.
 
-**There is nothing to download yet.** Builds appear under
-[Releases](../../releases) as a single Windows `.exe`.
+**The Chapter 1 preview build is available now** under
+[Releases](../../releases), as a single Windows `.exe`.
 
 ## What it is
 
@@ -13,6 +13,9 @@ original disc, and the patcher produces a patched, playable image.
 
 No game data is distributed here. The patcher is useless without a disc you
 already own.
+
+The current build is a preview: chapter 1 is translated and fitted to English.
+Later chapters are still in progress.
 
 ## How to use it
 
